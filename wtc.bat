@@ -1,2 +1,2 @@
 @echo off
-wt -d .
+wt -w 0 -d .
