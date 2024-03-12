@@ -1,4 +1,3 @@
 @echo off
 echo.
-cmd /c code .
-exit /b
+cmd /c code . & exit /b
