@@ -1,3 +1,2 @@
 @echo off
-echo.
-START /B "C:\Program Files\Notepad++\Notepad++.exe" %*
+start "" "%ProgramFiles%\Notepad++\notepad++.exe" %*
